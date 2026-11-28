@@ -8,9 +8,10 @@ var CATEGORIES = [
   { key: "fanart", label: "FAN ART" },
   { key: "commission", label: "COMMISSION" },
   { key: "works", label: "WORKS" },
-  { key: "original", label: "ORIGINAL" }
+  { key: "original", label: "ORIGINAL" },
+  { key: "sd", label: "SD" }
 ];
-var CAT_LABEL = { fanart: "FAN ART", commission: "COMMISSION", works: "WORKS", original: "ORIGINAL" };
+var CAT_LABEL = { fanart: "FAN ART", commission: "COMMISSION", works: "WORKS", original: "ORIGINAL", sd: "SD" };
 
 function track(name, params) {
   if (typeof window.trackEvent === "function") window.trackEvent(name, params || {});
