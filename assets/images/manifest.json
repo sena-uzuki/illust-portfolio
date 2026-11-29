@@ -559,6 +559,22 @@
       "width": 600
     }
   },
+  "assets/originals/無題206_20261129120205_Original.png": {
+    "main": {
+      "bytes": 232008,
+      "height": 2048,
+      "path": "assets/images/無題206_20261129120205_Original-2048.webp",
+      "width": 1536
+    },
+    "original_bytes": 1781785,
+    "sha256": "db92c41c63800e6f86ac14f7670574475be205902b166cc752deee7cb5ba6129",
+    "thumbnail": {
+      "bytes": 54930,
+      "height": 800,
+      "path": "assets/images/無題206_20261129120205_Original-800.webp",
+      "width": 600
+    }
+  },
   "assets/originals/無題231_20261125160914_Original.png": {
     "main": {
       "bytes": 139916,
