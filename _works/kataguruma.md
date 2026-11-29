@@ -2,7 +2,7 @@
 title: 🩵PPPP🧡肩ぐるま
 slug: kataguruma
 image: /assets/originals/PPPP2_Original.png
-category: FAN ART
+category: SD
 year: 2026.11
 order: 1900
 published: true
