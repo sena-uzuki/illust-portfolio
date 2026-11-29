@@ -6,10 +6,10 @@ var WORKS = window.WORKS_DATA || [];
 var CATEGORIES = [
   { key: "all", label: "ALL" },
   { key: "fanart", label: "FAN ART" },
+  { key: "sd", label: "SD" },
   { key: "commission", label: "COMMISSION" },
   { key: "works", label: "WORKS" },
-  { key: "original", label: "ORIGINAL" },
-  { key: "sd", label: "SD" }
+  { key: "original", label: "ORIGINAL" }
 ];
 var CAT_LABEL = { fanart: "FAN ART", commission: "COMMISSION", works: "WORKS", original: "ORIGINAL", sd: "SD" };
 
