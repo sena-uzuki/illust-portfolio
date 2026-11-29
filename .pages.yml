@@ -43,7 +43,7 @@ content:
         label: カテゴリー
         type: select
         options:
-          values: [FAN ART, COMMISSION, WORKS, ORIGINAL, SD]
+          values: [FAN ART, SD, COMMISSION, WORKS, ORIGINAL]
       - name: year
         label: 制作年
         type: number
