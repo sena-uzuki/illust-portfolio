@@ -463,6 +463,22 @@
       "width": 600
     }
   },
+  "assets/originals/ファムスール4_Original.png": {
+    "main": {
+      "bytes": 271140,
+      "height": 2048,
+      "path": "assets/images/ファムスール4_Original-2048.webp",
+      "width": 1536
+    },
+    "original_bytes": 1531565,
+    "sha256": "162fa6f7e134b3a8cc6e27a16815d35332337580c06376bf3f9fd430f9a19551",
+    "thumbnail": {
+      "bytes": 89444,
+      "height": 800,
+      "path": "assets/images/ファムスール4_Original-800.webp",
+      "width": 600
+    }
+  },
   "assets/originals/ロケット団_Original.png": {
     "main": {
       "bytes": 254662,
