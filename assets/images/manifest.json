@@ -1,4 +1,20 @@
 {
+  "assets/originals/IMG_2469.png": {
+    "main": {
+      "bytes": 102694,
+      "height": 2048,
+      "path": "assets/images/IMG_2469-2048.webp",
+      "width": 946
+    },
+    "original_bytes": 2054334,
+    "sha256": "000dccf0df99acbe2e0ede98fe2b027615c08eb4fbad45e875e61883c48d4f50",
+    "thumbnail": {
+      "bytes": 36964,
+      "height": 800,
+      "path": "assets/images/IMG_2469-800.webp",
+      "width": 370
+    }
+  },
   "assets/originals/PPPP2_Original.png": {
     "main": {
       "bytes": 187082,
@@ -460,6 +476,22 @@
       "bytes": 87910,
       "height": 800,
       "path": "assets/images/バニー_Original-1-800.webp",
+      "width": 600
+    }
+  },
+  "assets/originals/ファムスール2_Original.png": {
+    "main": {
+      "bytes": 240680,
+      "height": 2048,
+      "path": "assets/images/ファムスール2_Original-2048.webp",
+      "width": 1536
+    },
+    "original_bytes": 1673797,
+    "sha256": "bcb77d69a40a0a370216a4b08eb27e496c51e4762ab449c5d829f7887253faa0",
+    "thumbnail": {
+      "bytes": 81710,
+      "height": 800,
+      "path": "assets/images/ファムスール2_Original-800.webp",
       "width": 600
     }
   },
